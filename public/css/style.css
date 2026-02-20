@@ -4376,6 +4376,10 @@ span.we-re-hiring {
     height: 83px
 }
 
+.common-header>.container {
+    max-width: 1320px;
+}
+
 .common-header .logo-a {
     display: block
 }
@@ -7707,7 +7711,7 @@ a.back-btn i,
 
     .hero-bg {
     position: relative;
-    background-image: url("../images/hero.gif"); 
+    background-image: url("../images/back-vid.mp4"); 
     background-size: cover;      
     background-position:2.5% center;   
     background-repeat: no-repeat;
